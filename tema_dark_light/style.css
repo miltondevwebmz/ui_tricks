@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Century Gothic';
+    box-sizing: border-box;
+}
+:root {
+    --bg-dark: #000000;
+    --bg: #0d0d0d;
+    --bg-light: #1a1a1a;
+    --text: #f2f2f2;
+    --text-muted: #b3b3b3;
+    --border: #4d4d4d;
+    --gradient: linear-gradient(0deg, var(--bg) 95%, var(--bg-light));
+    --gradient-hover: linear-gradient(0deg, var(--bg), var(--bg-light));
+}
+body.light{
+    --bg-dark: #e6e6e6;
+    --bg: #f2f2f2;
+    --bg-light: #ffffff;
+    --text: #0d0d0d;
+    --text-muted: #4d4d4d;
+    transition: .7s;
+}
+body{
+    background-color: var(--bg-dark);
+    color: var(--text-muted);
+    transition: background-color .7s, color .7s;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    background-color: var(--bg);
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+h1{
+    color: var(--text);
+}
+p{
+    color: var(--text-muted);
+}
+button{
+    background-color: var(--bg-light);
+    padding: 0.5rem 1rem 0.7rem 1rem;
+    color: var(--text);
+    font-weight: 700;
+    border-radius: 0.5rem;
+    border: none;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    border: 1px solid var(--border);
+}

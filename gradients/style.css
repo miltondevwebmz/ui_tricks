@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.795);
+    box-shadow: 0 0 15px white;
+}
+div{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.item1{
+    background: radial-gradient(circle, #0f0f1b 40%, transparent 41%), conic-gradient(#665ae2 0 75%, #2a2a3e 75%);
+}
+.item2{
+    background: conic-gradient(from 0deg, #f43f5e, #fb923c, #facc15, #4ade80, #38bdf8, #818cf8, #f43f5e);
+}
+.item3{
+    background: conic-gradient(#665ae2 0 40%, #38bdf8 40% 70%, #f43f5e 70%);
+}
+.item4{
+    background: repeating-conic-gradient(#2a2a3e 0 25%, #1e1e2e 25% 50%);
+    background-size: 20px 20px;
+}
+.item5{
+    background: repeating-conic-gradient(#665ae2 0 9deg, #0f0f1b 9deg 18deg);
+}

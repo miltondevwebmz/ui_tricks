@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: arial;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #017b7f;
+        }
+        .dropdown{
+            position: relative;
+            width: 140px;
+        }
+        .dropdown button{
+            width: 100px;
+            text-align: left;
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            cursor: pointer;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px #00000014;
+        }
+        .dropdown BUTTON:hover{
+            background-color: #f7f7f7;
+        }
+        .menu{
+            position: absolute;
+            top: 110%;
+            left: 0;
+            width: 160px;
+            background-color: #fff;
+            border: 1px solid rgb(88, 88, 88);
+            border-radius: 6px;
+            padding: 6px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.102);
+            display: none;
+        }
+        .menu li{
+            list-style: none;
+            padding: 10px 14px;
+            font-size: 14px;
+        }
+        .menu li:hover{
+            background-color: #0000000d;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+        .menu li.delete{
+            color: red;
+        }
+        .dropdown:focus-within .menu{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+        <button>Open menu</button>
+
+        <ul class="menu">
+            <li>New File</li>
+            <li>Copy Link</li>
+            <li>Edit File</li>
+            <li class="delete">Delete File</li>
+        </ul>
+    </div>
+</body>
+</html>
