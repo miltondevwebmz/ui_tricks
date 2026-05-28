@@ -1,0 +1,78 @@
+@charset 'utf-8';
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: arial;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #017b7f;
+}
+.dropdown {
+  position: relative;
+  width: 140px;
+}
+.dropdown button {
+  width: 100px;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px #00000014;
+}
+.dropdown BUTTON:hover {
+  background-color: #f7f7f7;
+}
+.menu {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 160px;
+  background-color: #fff;
+  border: 1px solid rgb(88, 88, 88);
+  border-radius: 6px;
+  padding: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.102);
+  display: none;
+}
+.menu li {
+  list-style: none;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+.menu li:hover {
+  background-color: #0000000d;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.menu li.delete {
+  color: red;
+}
+.dropdown:focus-within .menu {
+  display: block;
+}
+.credit {
+  text-decoration: none;
+  position: fixed;
+  bottom: 20px;
+  right: 5vw;
+  background: #ccc;
+  padding: 4px 20px;
+  border-radius: 4px;
+  font: 18px/30px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Open Sans", sans-serif;
+  color: #017b7f;
+  border: 1px solid transparent;
+}
+.credit:hover {
+  color: white;
+  background: var(--text);
+  border: 1px solid #ccc;
+  transition: 0.3s ease-in-out;
+}

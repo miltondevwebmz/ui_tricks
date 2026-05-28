@@ -1,2 +1,2 @@
 Ola programador😀
-Teste: https://miltondevwebmz.github.io/focus_input/
+DEPLOY: https://miltondevwebmz.github.io/ui_tricks/input_focus

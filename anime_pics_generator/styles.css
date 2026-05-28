@@ -54,3 +54,22 @@ body{
 .anime-container{
     display: none;
 }
+
+.credit {
+    text-decoration: none;
+    position: fixed;
+    bottom: 20px;
+    right: 5vw;
+    background: rgb(148, 148, 19);
+    padding: 4px 20px;
+    border-radius: 4px;
+    font: 18px/30px ;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Open Sans', sans-serif;
+    color: white;
+    border: 1px solid rgb(148, 148, 19);
+}
+
+.credit:hover {
+    background: rgb(51, 51, 9);
+    transition: .3s ease-in-out;
+}
